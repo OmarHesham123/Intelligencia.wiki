@@ -1,29 +1,29 @@
-# Meeting Info: T, Sept. 20th, 2022 `9:00 - 9:15 PM`
+# Meeting Info: T, Sept. 20th, 2022 `9:00 - 9:15PM`
 
 
 ***
 
-### Attendees
+## Attendees
 
 
 ***
 
-### Purpose
+## Purpose
 
 
 ***
 
-### Agenda
+## Agenda
 
 
 ***
 
-### Covered Points
+## Covered Points
 
 
 ***
 
-### Future Meeting
+## Future Meeting
 
 
 
