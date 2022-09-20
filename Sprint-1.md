@@ -1,4 +1,4 @@
-# Meeting Info: T, Sept. 20th, 2022 `9:00 - 9:15PM`
+# Meeting 1: T, Sept. 20th, 2022 `9:00 - 9:15PM`
 
 
 
