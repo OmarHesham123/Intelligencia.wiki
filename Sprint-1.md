@@ -46,7 +46,18 @@
 
 - Team will submit the work for Sprint 1
  
+# Meeting #2: Thursday Sept. 22nd, 2022 `4:00PM - 4:15PM`
+## Attendees
+- Omar Mahmoud
+- Dina Yashaev
+- Zeineb Ben Mami
+- Rohan Das
+- Mira Aji
+- Amar Mahmoud
+- Mohammed Oharb
+- Kunal Harshilkumar Shah
+- Justin Latella
 
-
+## Agenda & Purpose
 
 
