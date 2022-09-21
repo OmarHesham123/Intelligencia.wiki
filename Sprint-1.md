@@ -39,8 +39,11 @@
 
 ## Future Meeting: Thursday Sep 22, 2022 at 4pm 
 -Team members need to completed the assigned tasks and present what they worked on to the rest of the team
+
 -Rest of the team will proofread the work completed 
+
 -Team will make sure that the submission for the 1st Sprint is complete and follows the guidelines posted on Moodle
+
 -Team will submit the work for Sprint 1
  
 
