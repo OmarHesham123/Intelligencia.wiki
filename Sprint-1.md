@@ -25,8 +25,9 @@
 - Assigned tasks to team members to be completed before Thursday Sep 22 4pm:
 >  * Description of the project (Dina)
 >  * Objective of the project (Kunal) 
+>  * Preparation and finalizing the repository requirements (Omar)
 >  * Meeting Minutes (Rotation between Zeineb and Amar)
->  * Comparative Study (Mohamed) 
+>  * Comparative Study (Rotation between Mohamed, Kunal, and Rohan) 
 >  * Remaining of the team will meet on Thursday to discuss all points
 
 - Chose the systems that the comparative study will be based on: 
