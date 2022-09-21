@@ -13,6 +13,7 @@
 
 ## Agenda & Purpose
 - Brainstorming for more core features and tools.
+- Comparative study research
 - Looking for E-Academy similar Apps.
 - Distribution of tasks.
 
