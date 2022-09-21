@@ -1,4 +1,4 @@
-# Meeting #1: T, Sept. 20th, 2022 `9:00 - 9:15PM`
+# Meeting #1: T, Sept. 20th, 2022 `8:45PM - 9:15PM`
 
 ## Attendees
 - Omar Mahmoud
@@ -18,11 +18,31 @@
 - Distribution of tasks.
 
 ## Covered Points
+- Completed Core Features of the system and posted them on the Readme.md 
 
+- Adjusted Team Info on the Readme.md
 
+- Assigned tasks to team members to be completed before Thursday Sep 22 4pm:
+>  * Description of the project (Dina)
+>  * Objective of the project (Kunal) 
+>  * Meeting Minutes (Rotation between Zeineb and Amar)
+>  * Comparative Study (Mohamed) 
+>  * Remaining of the team will meet on Thursday to discuss all points
 
+- Chose the systems that the comparative study will be based on: 
+> * https://www.tutor.com/
+> * https://www.skooli.com/
+> * https://gradesavers.com/
+> * https://tutorme.com/
 
-## Future Meeting
+- Chose the time slot for the next meeting
+
+## Future Meeting: Thursday Sep 22, 2022 at 4pm 
+-Team members need to completed the assigned tasks and present what they worked on to the rest of the team
+-Rest of the team will proofread the work completed 
+-Team will make sure that the submission for the 1st Sprint is complete and follows the guidelines posted on Moodle
+-Team will submit the work for Sprint 1
+ 
 
 
 
