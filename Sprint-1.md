@@ -43,6 +43,8 @@
 
 - Rest of the team will proofread the work completed 
 
+- Agreed on the E-Academy platform name 
+
 - Team will make sure that the submission for the 1st Sprint is complete and follows the guidelines posted on Moodle
 
 - Team will submit the work for Sprint 1
