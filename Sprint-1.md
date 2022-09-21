@@ -1,4 +1,4 @@
-# Meeting #1: T, Sept. 20th, 2022 `8:45PM - 9:15PM`
+# Meeting #1: Tuesday Sept. 20th, 2022 `8:45PM - 9:15PM`
 
 ## Attendees
 - Omar Mahmoud
