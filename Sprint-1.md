@@ -52,12 +52,9 @@
 # Meeting #2: Thursday Sept. 22nd, 2022 `4:00PM - 4:20PM`
 ## Attendees
 - Omar Mahmoud
-- Dina Yashaev
-- Zeineb Ben Mami
 - Rohan Das
 - Mira Aji
 - Amar Mahmoud
-- Mohammed Oharb
 - Kunal Harshilkumar Shah
 - Justin Latella
 
