@@ -59,7 +59,7 @@
 - Justin Latella
 
 ## Agenda & Purpose
-- Brainstorming name ideas.
+- Brainstorming on the platform name ideas.
 - Discussing comparative study progress.
 - Confirming everyone's tasks.
 
