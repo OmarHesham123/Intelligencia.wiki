@@ -59,5 +59,17 @@
 - Justin Latella
 
 ## Agenda & Purpose
+- Brainstorming name ideas.
+- Discussing comparative study progress.
+- Confirming everyone's tasks.
 
+- Assigned tasks to team members to be completed before Saturday, Sep 24:
+>  * Write Abstract (Omar)
+>  * Write Market Analysis (Mohamed, Amar, Kunal)
+>  * Document the Value (Justin)
+>  * Document the Features (Mira)
 
+## Covered Points
+- Discussed each person's role.
+- Brainstormed some ideas for the name.
+- Discussed the progress that was made on the comparative studies.
