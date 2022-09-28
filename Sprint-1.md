@@ -63,7 +63,7 @@
 - Discussing comparative study progress.
 - Confirming everyone's tasks.
 
-- Assigned tasks to team members to be completed before Saturday, Sep 24:
+- Assigned tasks to team members to be completed before Saturday, Sept. 24:
 >  * Write Abstract (Omar)
 >  * Write Market Analysis (Mohamed, Amar, Kunal)
 >  * Document the Value (Justin)
@@ -73,3 +73,23 @@
 - Discussed each person's role.
 - Brainstormed some ideas for the name.
 - Discussed the progress that was made on the comparative studies.
+
+# Meeting #3: Thursday Sept. 27th, 2022 `8:30PM - 9:00PM`
+## Attendees
+- Omar Mahmoud
+- Dina Yashaev
+- Zeineb Ben Mami
+- Rohan Das
+- Mira Aji
+- Amar Mahmoud
+- Kunal Harshilkumar Shah
+- Justin Latella
+
+## Agenda & Purpose
+
+
+- Assigned tasks to team members to be completed before Friday, Oct. 1:
+
+
+## Covered Points
+
