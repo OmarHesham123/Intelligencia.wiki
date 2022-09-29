@@ -12,10 +12,10 @@
 - Justin Latella
 
 ## Agenda & Purpose
-- Brainstorming for more core features and tools.
+- Brainstorming for more core features and tools
 - Comparative study research
-- Looking for E-Academy similar Apps.
-- Distribution of tasks.
+- Looking for E-Academy similar Apps
+- Distribution of tasks
 
 ## Covered Points
 - Completed Core Features of the system and posted them on the Readme.md 
@@ -68,6 +68,7 @@
 >  * Write Market Analysis (Mohamed, Amar, Kunal)
 >  * Document the Value (Justin)
 >  * Document the Features (Mira)
+>  * Document the Users (Zeineb)
 
 ## Covered Points
 - Discussed each person's role.
@@ -86,10 +87,14 @@
 - Justin Latella
 
 ## Agenda & Purpose
-
-
-- Assigned tasks to team members to be completed before Friday, Oct. 1:
-
+- Check the team's progress on the work done for Phase 1
+- Assign any remaining tasks to team members
+- Prepare a list of questions for the TA to answer before submitting the work
 
 ## Covered Points
-
+- Compared our system's features to similar systems available on the market
+- Brainstormed unique features that can be implemented on our system
+- Discussed the different users to our product
+- Discussed the comparative study that was done by the team members
+- Prepared questions to ask the TA
+- Scheduled to meet one last time before submitting the work for Phase 1
