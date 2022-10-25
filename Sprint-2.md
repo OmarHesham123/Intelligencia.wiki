@@ -20,8 +20,8 @@
 - Sprint 1 went great, team was responsive to messages, communication was respected
 - Sprint 1 tasks were completed on time
 - Went over Vision Document for Sprint 2 
-- Assigned parts to be completed at least 2-3 days before the due date so the entire team can proof read the document before submitting it
--
+- Assigned parts from the vision document to each member of the team to be completed at least 2-3 days before the due date so the entire team can proof read the document before submitting it
+- Created issues on the github repository for each task/part of the vision document for sprint 2 and assigned every team member to the issue
 
 ## Future Meeting: 
 - Team decided to set up the next team meeting after the midterm season and at least 1 week before the due date to check on everyone's progress
