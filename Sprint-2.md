@@ -12,9 +12,18 @@
 - Justin Latella
 
 ## Agenda & Purpose
-
+-Sprint 1 retrospective
+-Sprint 2 task distribution
+-Setting up next meeting with TA 
 
 ## Covered Points
-
+-Sprint 1 went great, team was responsive to messages, communication was respected
+-Sprint 1 tasks were completed on time
+-Went over Vision Document for Sprint 2 
+-Assigned parts to be completed at least 2-3 days before the due date so the entire team can proof read the document before submitting it
+-
 
 ## Future Meeting: 
+-Team decided to set up the next team meeting after the midterm season and at least 1 week before the due date to check on everyone's progress
+-Next meeting set for Tuesday October 25th, 2022 8:30pm 
+-Omar will email the TA and CC the team to schedule a meeting
