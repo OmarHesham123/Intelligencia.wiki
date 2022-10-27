@@ -52,4 +52,4 @@
 - Booked meeting time slot with TA for the mandatory meeting 
 
 ## Future Meeting: 
-- Thursday October 27th, 2022 8am
+- Thursday October 27th, 2022 8AM
