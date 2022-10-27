@@ -41,9 +41,15 @@
 - Justin Latella
 
 ## Agenda & Purpose
-
+- Vision document progress check
+- Q&A prep for meeting with TA
 
 ## Covered Points
-
+- Went over the vision document for sprint 2 
+- Validated completed parts with the team 
+- Reviewed use case diagram 
+- Set deadline for non completed parts to be done by Friday morning so the entire team can proofread the entire vision document before submitting it 
+- Booked meeting time slot with TA for the mandatory meeting 
 
 ## Future Meeting: 
+- Thursday October 27th, 2022 8am
