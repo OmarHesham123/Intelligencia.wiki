@@ -32,3 +32,4 @@
 
 ## Future Meeting: 
 
+November 22nd at 8:30
