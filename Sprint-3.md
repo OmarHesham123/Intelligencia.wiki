@@ -11,11 +11,23 @@
 - Justin Latella
 
 ## Agenda & Purpose
-- 
-- 
-- 
+- Review of programs for animation - decision to use Axure as it is simple and possible to use with the whole team
+- Split the tasks between everyone
+- Discussion of the final project presentation
 
 ## Covered Points
+
+Accounts creation - Kunal
+Guest Log-in - Omar
+Courses attribution to tutors - Mohammed
+Upload/download documents - Justin
+Lessons Request - Dina
+Sharedboard between students and tutors - Rohan
+Q and A forum for students' questions - Mira
+Rating system for tutors from students - Zeineb
+Multi-language Platform - Amar
+Animation for interactive learning - Omar
+Textbook Rentals - Mohammed
 
 
 ## Future Meeting: 
