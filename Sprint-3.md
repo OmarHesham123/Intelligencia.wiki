@@ -17,17 +17,17 @@
 
 ## Covered Points
 
-Accounts creation - Kunal
-Guest Log-in - Omar
-Courses attribution to tutors - Mohammed
-Upload/download documents - Justin
-Lessons Request - Dina
-Sharedboard between students and tutors - Rohan
-Q and A forum for students' questions - Mira
-Rating system for tutors from students - Zeineb
-Multi-language Platform - Amar
-Animation for interactive learning - Omar
-Textbook Rentals - Mohammed
+- Accounts creation - Kunal
+- Guest Log-in - Omar
+- Courses attribution to tutors - Mohammed
+- Upload/download documents - Justin
+- Lessons Request - Dina
+- Sharedboard between students and tutors - Rohan
+- Q and A forum for students' questions - Mira
+- Rating system for tutors from students - Zeineb
+- Multi-language Platform - Amar
+- Animation for interactive learning - Omar
+- Textbook Rentals - Mohammed
 
 
 ## Future Meeting: 
