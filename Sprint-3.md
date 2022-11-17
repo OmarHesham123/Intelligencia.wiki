@@ -16,7 +16,7 @@
 - Discussion of the final project presentation
 
 ## Covered Points
-
+Distributing the features among the team to start animating our E-Academy:  
 - Accounts creation - Kunal
 - Guest Log-in - Omar
 - Courses attribution to tutors - Mohammed
