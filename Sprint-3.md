@@ -57,3 +57,7 @@ November 22nd at 8:30
 - Going over Change Management document
 - Selecting time for meeting with TA for questions
 - Selecting time for presentation 
+
+## Future Meeting: 
+
+November 29th at 8:30
