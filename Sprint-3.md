@@ -33,3 +33,27 @@ Distributing the features among the team to start animating our E-Academy:
 ## Future Meeting: 
 
 November 22nd at 8:30
+
+
+# Meeting #2: Tuesday Nov. 22nd, 2022 `9:00PM - 9:50PM`
+
+## Attendees
+- Omar Mahmoud
+- Dina Yashaev
+- Zeineb Ben Mami - late
+- Rohan Das
+- Kunal Harshilkumar Shah - late
+- Justin Latella
+- Amar Mahmoud - late
+
+## Agenda & Purpose
+- Review of animation progress on Axure
+- Set up meeting with TA
+- Set up time for presentation
+
+## Covered Points
+- Going over Axure and analyzing the animation 
+- Teaching how to use Axure
+- Going over Change Management document
+- Selecting time for meeting with TA for questions
+- Selecting time for presentation 
